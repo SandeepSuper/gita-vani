@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spiritual Theme Colors -->
+    <color name="saffron_primary">#FF9933</color>
+    <color name="saffron_dark">#CC7A00</color>
+    <color name="deep_blue">#002147</color>
+    <color name="gold_accent">#FFD700</color>
+    <color name="gold_dark">#DAA520</color>
+    <color name="cream">#FFFDD0</color>
+    <color name="semi_transparent_black">#B3000000</color>
+
+    <!-- Overrides for default theme names to ensure compatibility -->
+    <color name="purple_200">#FFD700</color>
+    <color name="purple_500">#FF9933</color>
+    <color name="purple_700">#CC7A00</color>
+    <color name="teal_200">#FFD700</color>
+    <color name="teal_700">#002147</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

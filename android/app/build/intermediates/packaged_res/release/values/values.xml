@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="cream">#FFFDD0</color>
+    <color name="deep_blue">#002147</color>
+    <color name="gold_accent">#FFD700</color>
+    <color name="gold_dark">#DAA520</color>
+    <color name="purple_200">#FFD700</color>
+    <color name="purple_500">#FF9933</color>
+    <color name="purple_700">#CC7A00</color>
+    <color name="saffron_dark">#CC7A00</color>
+    <color name="saffron_primary">#FF9933</color>
+    <color name="semi_transparent_black">#B3000000</color>
+    <color name="teal_200">#FFD700</color>
+    <color name="teal_700">#002147</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_header">Bhagavad Gita Vani</string>
+    <string name="app_name">Gita Vani</string>
+    <string name="chapter_verse_placeholder">Chapter %1$d, Verse %2$d</string>
+    <string name="get_answer">Get Answer</string>
+    <style name="Theme.GitaApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/saffron_primary</item>
+        <item name="colorPrimaryVariant">@color/saffron_dark</item>
+        <item name="colorOnPrimary">@color/deep_blue</item>
+        
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorSecondaryVariant">@color/gold_dark</item>
+        <item name="colorOnSecondary">@color/deep_blue</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

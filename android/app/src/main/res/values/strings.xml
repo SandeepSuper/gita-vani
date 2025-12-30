@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Gita Vani</string>
+    <string name="app_header">Bhagavad Gita Vani</string>
+    <string name="get_answer">Get Answer</string>
+    <string name="chapter_verse_placeholder">Chapter %1$d, Verse %2$d</string>
+</resources>
